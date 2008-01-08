@@ -4,6 +4,10 @@
 
 Apexer is the Atom Publishing Protocol Exerciser, a command line tools that gets installed with the `atompubbase` Python library. It allows you to interact with an Atom Publishing Protocol service via the command line, including manipulating media entries.
 
+= Installation =
+
+See ApexerInstallation.
+
 = Overview =
 
 Apexer is a command line tool that has the same 'sub-command' type of interface as subversion. If you run `apexer help` you will get a list of sub-commands that you can use. You can then get help for each sub-command, for example:
