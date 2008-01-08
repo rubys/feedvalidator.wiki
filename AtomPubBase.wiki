@@ -1,0 +1,18 @@
+#summary An AtomPub client library
+
+= Introduction =
+
+The `atompubbase` library is a Python client library for
+AtomPub services. 
+
+= Documentation =
+
+The documentation for the library is found in these two pydoc files:
+
+  * [http://feedvalidator.googlecode.com/svn/trunk/apptestsuite/client/atompubbase/docs/events.html events]
+  * [http://feedvalidator.googlecode.com/svn/trunk/apptestsuite/client/atompubbase/docs/model.html  model]
+
+= Installation = 
+
+Follow the [ApexerInstall installation instructions for `apexer`] to install the `atompubbase` library.
+
