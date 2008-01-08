@@ -6,7 +6,7 @@ Apexer is the Atom Publishing Protocol Exerciser, a command line tools that gets
 
 = Installation =
 
-See ApexerInstallation.
+See ApexerInstall.
 
 = Overview =
 
