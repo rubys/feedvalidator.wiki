@@ -39,7 +39,7 @@ Apexer is a modal program, that is, it remembers where you were the next time yo
 
 Let's walk through a simple example of using `apexer`. We start at the Service Document:
 {{{
-apexer apexer service "http://bitworking.org/projects/apptestsite/app.cgi/service/;service_document"
+apexer service "http://bitworking.org/projects/apptestsite/app.cgi/service/;service_document"
 }}}
 
 Note that we didn't give it a session file, and I haven't defined the environment variable `APEXER_CMD_LINE_SESSION` so the session file will be store in `$HOME/.apexer/session`, and will be created if not present. 
