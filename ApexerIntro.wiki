@@ -2,7 +2,7 @@
 
 = Introduction =
 
-Apexer is the Atom Publishing Protocol Exerciser, a command line tools that gets installed with the `atompubbase` Python library. It allows you to interact with an Atom Publishing Protocol service via the command line, including manipulating media entries.
+Apexer is the Atom Publishing Protocol Exerciser, a command line tools that gets installed with the [AtomPubBase `atompubbase`] Python library. It allows you to interact with an Atom Publishing Protocol service via the command line, including manipulating media entries.
 
 = Installation =
 
