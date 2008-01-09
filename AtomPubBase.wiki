@@ -3,7 +3,8 @@
 = Introduction =
 
 The `atompubbase` library is a Python client library for
-AtomPub services. 
+AtomPub services. Along with the library comes a command line
+tools for interacting with AtomPub services call `apexer`. There is an [ApexerIntro an introduction to how to use `apexer`].
 
 = Documentation =
 
@@ -14,5 +15,4 @@ The documentation for the library is found in these two pydoc files:
 
 = Installation = 
 
-Follow the [ApexerInstall installation instructions for `apexer`] to install the `atompubbase` library.
-
+Follow the [ApexerInstall installation instructions for `apexer`] to install the `atompubbase` library. 
