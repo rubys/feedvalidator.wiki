@@ -1,0 +1,10 @@
+#summary A list of requested extension namespaces
+
+= Introduction =
+
+An extension namespace needs to go through a number of stages before being supported. This page tracks requested namespaces along with the necessary next steps.
+
+
+= Details =
+
+||*Request*||*Namespace*||*Spec*||*Test cases*||*Patch*||*Deployed?*||
