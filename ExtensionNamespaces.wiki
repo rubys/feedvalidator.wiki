@@ -7,4 +7,17 @@ An extension namespace needs to go through a number of stages before being suppo
 
 = Details =
 
-||*Request*||*Namespace*||*Spec*||*Test cases*||*Patch*||*Deployed?*||
+|| *Request* || *Namespace* || *Spec* || *Test cases* || *Patch* || *Deployed?* ||
+|| http://groups.google.com/group/feedvalidator-users/browse_thread/thread/d9875d1b5313de65 || http://pipes.yahoo.com || || || || ||
+|| http://groups.google.com/group/feedvalidator-users/browse_thread/thread/3166770db9a1ed0e || http://www.adobe.com/amp/1.0 || || || || ||
+|| http://groups.google.com/group/feedvalidator-users/browse_thread/thread/05c7fded6f80132e || http://www.colorfulsoftware.com/projects/atomsphere/extension/sort/1.0 || || || || ||
+|| http://groups.google.com/group/feedvalidator-users/browse_thread/thread/97e734aa138904f3 || http://prismstandard.org/namespaces/basic/2.0/ || http://www.prismstandard.org/specifications/2.1/ || || || ||
+|| http://groups.google.com/group/feedvalidator-users/browse_thread/thread/fe61f0ec215807e8 || http://zeevee.com/zinc/2009 || http://www.zeevee.com/zinc/developers/rssspec || || || ||
+|| http://groups.google.com/group/feedvalidator-users/browse_thread/thread/19edda993fbf5e33 || http://xmlns.transmission.cc/ || http://wiki.transmission.cc/upload/b/b4/Tx_metadata_standard_1.0.pdf || || || ||
+|| http://groups.google.com/group/feedvalidator-users/browse_thread/thread/a246aef345b067b0 || http://www.brightcove.tv/link || || || || ||
+|| http://groups.google.com/group/feedvalidator-users/browse_thread/thread/361d4d6042148cd2# || http://base.google.com/ns/1.0 http://base.google.com/cns/1.0 || || || || ||
+|| http://groups.google.com/group/feedvalidator-users/browse_thread/thread/1d8996c8f579b82f || http://a9.com/-/opensearch/extensions/relevance/1.0/ || http://www.opensearch.org/Specifications/OpenSearch/Extensions/Relevance/1.0/Draft_1 || || || ||
+|| http://groups.google.com/group/feedvalidator-users/browse_thread/thread/a94a53b0a5af04c6 || http://gdata.youtube.com/schemas/2007 || || || || ||
+|| http://groups.google.com/group/feedvalidator-users/browse_thread/thread/8197567fc04f97e7 http://groups.google.com/group/feedvalidator-users/browse_thread/thread/422ce4fd7f986fa1 http://groups.google.com/group/feedvalidator-users/browse_thread/thread/f4402016311a7e41 || http://schemas.google.com/g/2005 || || || || ||
+|| http://groups.google.com/group/feedvalidator-users/browse_thread/thread/481cf8cb60dd7833 || http://api.maps.yahoo.com/Maps/V1/AnnotatedMaps.xsd || || || || ||
+|| http://groups.google.com/group/feedvalidator-users/browse_thread/thread/82d6d7c5a7b2244 || http://developer.longtailvideo.com/trac/wiki/FlashFormats || http://developer.longtailvideo.com/trac/wiki/Player5Formats#JWPlayerNamespace || || || ||
