@@ -35,3 +35,4 @@ Code is written to ensure the tests pass. It needs to agree with their conclusio
 || http://groups.google.com/group/feedvalidator-users/browse_thread/thread/dab8a72e730c2abb/04313459cd69223f || http://www.andymatuschak.org/xml-namespaces/sparkle || http://sparkle.andymatuschak.org/documentation/pmwiki.php/Documentation/PublishingAnUpdate || || || ||
 || http://groups.google.com/group/feedvalidator-users/browse_thread/thread/2f04e95b8cb957b7/057195fe6e8883fe || http://boxee.tv/spec/rss/ || http://developer.boxee.tv/rss.html || || || ||
 || http://groups.google.com/group/feedvalidator-users/browse_thread/thread/2a73b617b79ca278/ab95f2e4de2eac72 || http://www.itunesu.com/feed || || || || ||
+|| http://groups.google.com/group/feedvalidator-users/browse_thread/thread/4a4620d22bd7a15d || http://api.twitter.com || || || || ||
