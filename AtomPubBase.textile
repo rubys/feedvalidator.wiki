@@ -4,7 +4,7 @@ h3. Introduction
 
 The @atompubbase@ library is a Python client library for
 AtomPub services. Along with the library comes a command line
-tools for interacting with AtomPub services call @apexer@ that is built on top of @atompubbase@. There is an [ApexerIntro an introduction to how to use @apexer@].
+tools for interacting with AtomPub services call @apexer@ that is built on top of @atompubbase@. There is an "an introduction to how to use @apexer@":ApexerIntro.
 
 h3. Documentation
 
@@ -17,4 +17,4 @@ Look at the "live_test.py":http://feedvalidator.googlecode.com/svn/trunk/apptest
 
 h3. Installation
 
-Follow the [ApexerInstall installation instructions for @apexer@] to install the @atompubbase@ library. 
+Follow the "installation instructions for @apexer@":ApexerInstall to install the @atompubbase@ library. 

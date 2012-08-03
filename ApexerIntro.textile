@@ -2,11 +2,11 @@ h2. Overview of how to use Apexer
 
 h3. Introduction
 
-Apexer is the Atom Publishing Protocol Exerciser, a command line tools that gets installed with the [AtomPubBase @atompubbase@] Python library. It allows you to interact with an Atom Publishing Protocol service via the command line, including manipulating media entries.
+Apexer is the Atom Publishing Protocol Exerciser, a command line tools that gets installed with the "@atompubbase@":AtomPubBase Python library. It allows you to interact with an Atom Publishing Protocol service via the command line, including manipulating media entries.
 
 h3. Installation
 
-See [ApexerInstall].
+See "ApexerInstall":ApexerInstall.
 
 h3. Overview
 
@@ -30,7 +30,7 @@ options:
   -r, --raw             Print the raw response body received.
   -i, --include         Print the HTTP headers received.
 
-p. Apexer is a modal program, that is, it remembers where you were the next time you run the program. As you interact with an Atom Publishing Protocol (AtomPub) service you will move down from the Service Document to a Collection and finally to working with an individual Entry. The current Service Document, Collection and Entry are saved by `apexer` and remembered the next time the program is run. That information is the Session State and it is looked for in the following places (and in the following order):
+p. Apexer is a modal program, that is, it remembers where you were the next time you run the program. As you interact with an Atom Publishing Protocol (AtomPub) service you will move down from the Service Document to a Collection and finally to working with an individual Entry. The current Service Document, Collection and Entry are saved by @apexer@ and remembered the next time the program is run. That information is the Session State and it is looked for in the following places (and in the following order):
 
 bc.    - command line argument
    - $APEXER_CMD_LINE_SESSION
@@ -38,7 +38,8 @@ bc.    - command line argument
 
 h3. Example
 
-Let's walk through a simple example of using `apexer`. We start at the Service Document:
+Let's walk through a simple example of using @apexer@. We start at the Service Document:
+
 bc. apexer service "http://bitworking.org/projects/apptestsite/app.cgi/service/;service_document"
 
 Note that we didn't give it a session file, and I haven't defined the environment variable @APEXER_CMD_LINE_SESSION@ so the session file will be store in @$HOME/.apexer/session@, and will be created if not present. 
