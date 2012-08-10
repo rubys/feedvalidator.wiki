@@ -12,8 +12,7 @@ An extension requires a stable, clear public specification. It should answer any
 
 h4. Test cases
 
-Test cases are concrete sample documents that demonstrate valid or invalid behaviour along with a description of what the validator's conclusion should be. See
-"the existing extension tests":http://feedvalidator.org/testcases/ext/ for examples.
+Test cases are concrete sample documents that demonstrate valid or invalid behaviour along with a description of what the validator's conclusion should be. See "the existing extension tests":http://feedvalidator.org/testcases/ext/ for examples.
 
 h4. Patch
 
