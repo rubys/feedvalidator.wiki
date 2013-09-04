@@ -39,3 +39,4 @@ h3. Details
 | "(mailing list)":https://groups.google.com/group/feedvalidator-users/browse_thread/thread/2a73b617b79ca278/ab95f2e4de2eac72 | http://www.itunesu.com/feed | | | | |
 | "(mailing list)":https://groups.google.com/group/feedvalidator-users/browse_thread/thread/4a4620d22bd7a15d | http://api.twitter.com | | | | |
 | "(mailing list)":https://groups.google.com/d/msg/feedvalidator-users/9LCTo6HWUbE/t2lzd9k5qRoJ | http://www.rawvoice.com/rawvoiceRssModule/ | "http://www.rawvoice.com/services/tools-and-resources/rawvoice-rss-2-0-module-xmlns-namespace-rss2/":http://www.rawvoice.com/services/tools-and-resources/rawvoice-rss-2-0-module-xmlns-namespace-rss2/ | | | |
+| "(mailing list)":https://groups.google.com/d/msg/feedvalidator-users/SLls5wtnLtU/BBBjS2h7ToUJ | http://www.google.com/kml/ext/2.2 | "https://developers.google.com/kml/documentation/kmlreference#kmlextension":https://developers.google.com/kml/documentation/kmlreference#kmlextension | | | |
